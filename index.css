@@ -1775,3 +1775,80 @@ Once you insert your logo in HTML, you can use this style:
     }
 
 }
+
+/* ==============================
+   EDUKRANTI INTRO VIDEO SECTION
+================================= */
+
+.video-section {
+    padding: 80px 20px;
+    background: #100d2b;
+    color: #ffffff;
+    text-align: center;
+}
+
+.video-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-section .section-tag {
+    display: inline-block;
+    color: #ffb62e;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.video-section h2 {
+    font-size: clamp(28px, 5vw, 46px);
+    margin-bottom: 18px;
+    font-weight: 800;
+}
+
+.video-section h2 span {
+    color: #ff9b24;
+}
+
+.video-section p {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    color: #d5d1e6;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .video-section {
+        padding: 50px 16px;
+    }
+
+    .video-section p {
+        font-size: 14px;
+    }
+
+    .video-wrapper {
+        border-radius: 12px;
+    }
+}
+
