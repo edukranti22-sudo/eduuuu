@@ -1776,79 +1776,89 @@ Once you insert your logo in HTML, you can use this style:
 
 }
 
-/* ==============================
-   EDUKRANTI INTRO VIDEO SECTION
-================================= */
 
-.video-section {
-    padding: 80px 20px;
-    background: #100d2b;
-    color: #ffffff;
-    text-align: center;
+/* ===== EDUKRANTI VIDEO SECTION FIX ===== */
+
+#intro-video.ek-intro-video {
+    display: block !important;
+    width: 100% !important;
+    padding: 75px 20px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: #fff8ee !important;
+    text-align: center !important;
 }
 
-.video-content {
-    max-width: 1000px;
-    margin: 0 auto;
+#intro-video .ek-video-inner {
+    width: 100% !important;
+    max-width: 1050px !important;
+    margin: 0 auto !important;
 }
 
-.video-section .section-tag {
-    display: inline-block;
-    color: #ffb62e;
-    letter-spacing: 3px;
-    font-size: 13px;
-    font-weight: 700;
-    margin-bottom: 15px;
+#intro-video .ek-video-label {
+    display: block !important;
+    color: #7137db !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    letter-spacing: 3px !important;
+    margin-bottom: 15px !important;
 }
 
-.video-section h2 {
-    font-size: clamp(28px, 5vw, 46px);
-    margin-bottom: 18px;
-    font-weight: 800;
+#intro-video h2 {
+    font-size: clamp(28px, 4vw, 46px) !important;
+    line-height: 1.2 !important;
+    font-weight: 800 !important;
+    color: #171331 !important;
+    margin: 0 0 18px !important;
 }
 
-.video-section h2 span {
-    color: #ff9b24;
+#intro-video h2 span {
+    color: #f28b24 !important;
 }
 
-.video-section p {
-    max-width: 700px;
-    margin: 0 auto 35px;
-    color: #d5d1e6;
-    line-height: 1.8;
-    font-size: 16px;
+#intro-video .ek-video-description {
+    max-width: 720px !important;
+    margin: 0 auto 35px !important;
+    color: #5d5870 !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
 }
 
-.video-wrapper {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    max-width: 900px;
-    margin: 0 auto;
-    overflow: hidden;
-    border-radius: 18px;
-    border: 1px solid rgba(255,255,255,0.15);
-    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+#intro-video .ek-video-frame {
+    width: 100% !important;
+    max-width: 900px !important;
+    margin: 0 auto !important;
+    aspect-ratio: 16 / 9 !important;
+    position: relative !important;
+    overflow: hidden !important;
+    border-radius: 18px !important;
+    box-shadow: 0 20px 55px rgba(23, 19, 49, 0.15) !important;
+    background: #171331 !important;
 }
 
-.video-wrapper iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    display: block;
+#intro-video .ek-video-frame iframe {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    border: 0 !important;
 }
 
-/* Mobile adjustment */
 @media (max-width: 600px) {
-    .video-section {
-        padding: 50px 16px;
+    #intro-video.ek-intro-video {
+        padding: 45px 16px !important;
     }
 
-    .video-section p {
-        font-size: 14px;
+    #intro-video h2 {
+        font-size: 29px !important;
     }
 
-    .video-wrapper {
-        border-radius: 12px;
+    #intro-video .ek-video-description {
+        font-size: 14px !important;
+    }
+
+    #intro-video .ek-video-frame {
+        border-radius: 12px !important;
     }
 }
-
